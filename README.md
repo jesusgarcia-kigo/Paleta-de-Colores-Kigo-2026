@@ -1,0 +1,1 @@
+# Paleta-de-Colores-Kigo-2026
